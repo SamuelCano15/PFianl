@@ -1,0 +1,17 @@
+D:\Documentos\Otros\POO_Isabella\proyectos\Herencia y polimorfismo\p_multiplex\obj\Debug\net10.0\p_multiplex.GeneratedMSBuildEditorConfig.editorconfig
+D:\Documentos\Otros\POO_Isabella\proyectos\Herencia y polimorfismo\p_multiplex\obj\Debug\net10.0\p_multiplex.AssemblyInfoInputs.cache
+D:\Documentos\Otros\POO_Isabella\proyectos\Herencia y polimorfismo\p_multiplex\obj\Debug\net10.0\p_multiplex.AssemblyInfo.cs
+D:\Documentos\Otros\POO_Isabella\proyectos\Herencia y polimorfismo\p_multiplex\obj\Debug\net10.0\p_multiplex.csproj.CoreCompileInputs.cache
+D:\Documentos\Otros\POO_Isabella\proyectos\Herencia y polimorfismo\p_multiplex\bin\Debug\net10.0\p_multiplex.exe
+D:\Documentos\Otros\POO_Isabella\proyectos\Herencia y polimorfismo\p_multiplex\bin\Debug\net10.0\p_multiplex.deps.json
+D:\Documentos\Otros\POO_Isabella\proyectos\Herencia y polimorfismo\p_multiplex\bin\Debug\net10.0\p_multiplex.runtimeconfig.json
+D:\Documentos\Otros\POO_Isabella\proyectos\Herencia y polimorfismo\p_multiplex\bin\Debug\net10.0\p_multiplex.dll
+D:\Documentos\Otros\POO_Isabella\proyectos\Herencia y polimorfismo\p_multiplex\bin\Debug\net10.0\p_multiplex.pdb
+D:\Documentos\Otros\POO_Isabella\proyectos\Herencia y polimorfismo\p_multiplex\obj\Debug\net10.0\p_multiplex.dll
+D:\Documentos\Otros\POO_Isabella\proyectos\Herencia y polimorfismo\p_multiplex\obj\Debug\net10.0\refint\p_multiplex.dll
+D:\Documentos\Otros\POO_Isabella\proyectos\Herencia y polimorfismo\p_multiplex\obj\Debug\net10.0\p_multiplex.pdb
+D:\Documentos\Otros\POO_Isabella\proyectos\Herencia y polimorfismo\p_multiplex\obj\Debug\net10.0\p_multiplex.genruntimeconfig.cache
+D:\Documentos\Otros\POO_Isabella\proyectos\Herencia y polimorfismo\p_multiplex\obj\Debug\net10.0\ref\p_multiplex.dll
+C:\Users\user\Desktop\p_multiplex\obj\Debug\net10.0\p_multiplex.dll
+C:\Users\user\Desktop\p_multiplex\obj\Debug\net10.0\refint\p_multiplex.dll
+C:\Users\user\Desktop\p_multiplex\obj\Debug\net10.0\p_multiplex.pdb

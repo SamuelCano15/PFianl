@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "p_parque_con_evento/1.0.0": {
+        "runtime": {
+          "p_parque_con_evento.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "p_parque_con_evento/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

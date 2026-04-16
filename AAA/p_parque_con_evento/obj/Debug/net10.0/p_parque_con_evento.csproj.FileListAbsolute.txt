@@ -1,0 +1,17 @@
+C:\Users\Usuario\Documents\Paradigmas Programacion\p_parque_con_evento\obj\Debug\net10.0\p_parque_con_evento.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Usuario\Documents\Paradigmas Programacion\p_parque_con_evento\obj\Debug\net10.0\p_parque_con_evento.AssemblyInfoInputs.cache
+C:\Users\Usuario\Documents\Paradigmas Programacion\p_parque_con_evento\obj\Debug\net10.0\p_parque_con_evento.AssemblyInfo.cs
+C:\Users\Usuario\Documents\Paradigmas Programacion\p_parque_con_evento\obj\Debug\net10.0\p_parque_con_evento.csproj.CoreCompileInputs.cache
+C:\Users\Usuario\Documents\Paradigmas Programacion\p_parque_con_evento\bin\Debug\net10.0\p_parque_con_evento.exe
+C:\Users\Usuario\Documents\Paradigmas Programacion\p_parque_con_evento\bin\Debug\net10.0\p_parque_con_evento.deps.json
+C:\Users\Usuario\Documents\Paradigmas Programacion\p_parque_con_evento\bin\Debug\net10.0\p_parque_con_evento.runtimeconfig.json
+C:\Users\Usuario\Documents\Paradigmas Programacion\p_parque_con_evento\bin\Debug\net10.0\p_parque_con_evento.dll
+C:\Users\Usuario\Documents\Paradigmas Programacion\p_parque_con_evento\bin\Debug\net10.0\p_parque_con_evento.pdb
+C:\Users\Usuario\Documents\Paradigmas Programacion\p_parque_con_evento\obj\Debug\net10.0\p_parque_con_evento.dll
+C:\Users\Usuario\Documents\Paradigmas Programacion\p_parque_con_evento\obj\Debug\net10.0\refint\p_parque_con_evento.dll
+C:\Users\Usuario\Documents\Paradigmas Programacion\p_parque_con_evento\obj\Debug\net10.0\p_parque_con_evento.pdb
+C:\Users\Usuario\Documents\Paradigmas Programacion\p_parque_con_evento\obj\Debug\net10.0\p_parque_con_evento.genruntimeconfig.cache
+C:\Users\Usuario\Documents\Paradigmas Programacion\p_parque_con_evento\obj\Debug\net10.0\ref\p_parque_con_evento.dll
+C:\Users\user\Desktop\p_parque_con_evento\obj\Debug\net10.0\p_parque_con_evento.dll
+C:\Users\user\Desktop\p_parque_con_evento\obj\Debug\net10.0\refint\p_parque_con_evento.dll
+C:\Users\user\Desktop\p_parque_con_evento\obj\Debug\net10.0\p_parque_con_evento.pdb
